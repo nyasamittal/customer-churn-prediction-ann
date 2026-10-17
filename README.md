@@ -1,4 +1,4 @@
-# Customer Churn Prediction — Artificial Neural Network
+# Customer Churn Prediction - Artificial Neural Network
 
 ## Overview
 A feedforward Artificial Neural Network (ANN) developed to predict customer churn for a telecommunications company. The model identifies customers likely to discontinue the service, enabling proactive retention strategies. The goal is to identify customers likely to discontinue the service so that proactive retention strategies can be applied.
